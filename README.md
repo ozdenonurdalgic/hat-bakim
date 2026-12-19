@@ -1,3 +1,23 @@
+# Aircraft Line Maintenance Viewer + Maintenance Tracker (demo)
+
+**Live demo:** https://b737-hat-bakim.ozden-onur-dalgic.workers.dev
+
+A browser-based 3D aircraft viewer and maintenance-tracking demo for training and presentation. Plain JavaScript with three.js, no build step, served from Cloudflare Workers; desktop and mobile packages are in `paket/`.
+
+- **3D viewer** for five aircraft types (737 MAX 8, 737-800, A321neo, A330-300, 787-9). Parts are organized by zone, sub-group and ATA chapter; any part can be linked directly (`index.html#a321neo:landL`).
+- **Parametric geometry:** wings, tail and winglets with airfoil cross-sections, fuselage, engines, landing gear and a full cabin layout are generated in code.
+- **System catalog:** servicing points, structure, cockpit, electrical, hydraulic, air-conditioning, fuel, flight controls, engine, APU, doors and avionics LRUs; conditional inspections (ATA 05-51) with lightning-zone checklists.
+- **Maintenance tracker demo:** fleet, defects / MEL items, scheduled maintenance, life-limited parts and history, stored in the browser; the viewer shows the same records on each part's card.
+
+For training and demonstration only: real maintenance always follows the approved AMM, IPC and MEL. All tracker data is fictional.
+
+**Tech:** JavaScript, three.js (r147), HTML/CSS, Cloudflare Workers.
+
+**Software:** Özden Onur Dalgıç (all code). Co-created with Liva Nur Maden.
+
+---
+*Türkçe açıklama aşağıda.*
+
 # Hat Bakım Görüntüleyici + Bakım Takip (demo)
 
 Canlı adres: https://b737-hat-bakim.ozden-onur-dalgic.workers.dev
